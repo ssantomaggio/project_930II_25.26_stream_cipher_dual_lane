@@ -83,4 +83,4 @@ The pipeline reduces ALM use by mapping the substitution tables to M10K memories
 ## Authors
 
 - **Stefano Santomaggio** — [ssantomaggio](https://github.com/ssantomaggio)
-- **Claudio Cingillo**
+- **Claudio Cingillo** - [claudiocingillo] (https://github.com/Flyon321)
